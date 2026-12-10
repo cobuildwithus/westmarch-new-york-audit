@@ -1,0 +1,12 @@
+{
+  "slug": "new-york-audit",
+  "nodeId": "new-york-audit",
+  "title": "New York spending audit",
+  "shortLabel": "New York audit",
+  "question": "Where does New York's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-new-york-audit",
+  "benchmarkToolsSha": null
+}
