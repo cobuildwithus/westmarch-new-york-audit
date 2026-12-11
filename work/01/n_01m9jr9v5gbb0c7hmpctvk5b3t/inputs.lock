@@ -1,0 +1,20 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=request_id,start_date,agency_name,short_title,selection_method_description,pin,contract_amount,vendor_name,category_description&$where=agency_name%3D%27Transportation%27%20AND%20upper(short_title)%20like%20%27%25GENERAL%20CONSTRUCTION%25%27&$order=start_date,request_id",
+    "sha256": "a72b15c2ea93b93596b598809bbd1ef9253f0315e3323dc55091f27dcfa3033b",
+    "fetchReceiptId": "b63ce14fe7c4ed9930c9c63831203c14f44f1a0a70f34c67ee098c766733f386"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=date_extract_y(start_date)%20as%20year,max(contract_amount)%20as%20max_amount,count(*)%20as%20awards&$where=selection_method_description%3D%27M/WBE%20Noncompetitive%20Small%20Purchase%27&$group=year&$order=year",
+    "sha256": "6078a6589e0a60d368c6a13c8b198dbb3fd61543664a4f7050cbfc28d17df66c",
+    "fetchReceiptId": "c46c36b871dc154d3db9d824217482fe0ab11686ee7edbd22f59f0cac9d3e90a"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=min(start_date)%20as%20first_award_over_1m&$where=selection_method_description%3D%27M/WBE%20Noncompetitive%20Small%20Purchase%27%20AND%20contract_amount%3E1000000",
+    "sha256": "dc6f33f3a125d08a563c284f20ea796ed34c64b8edf9bdb68d1e45979b788edd",
+    "fetchReceiptId": "eedf7dad4309c5258feddfd1e5ec4ea84190e23e3bbf6413b2ce795e8894bf0e"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "id": "n_01m9jr9v5gbb0c7hmpctvk5b3t",
+  "parent": "new-york-audit",
+  "kind": "result",
+  "title": "NYC DOT split one construction job into three same-day no-bid awards of exactly $1.5M each",
+  "shortLabel": "DOT $4.5M no-bid split",
+  "claimedState": "supported",
+  "tags": [
+    "contracts",
+    "split-threshold",
+    "transportation"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  }
+}
