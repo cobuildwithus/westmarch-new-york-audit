@@ -1,0 +1,20 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=request_id,start_date,agency_name,short_title,selection_method_description,pin,contract_amount,vendor_name,category_description&$where=agency_name%3D%27Transportation%27%20AND%20selection_method_description%3D%27M/WBE%20Noncompetitive%20Small%20Purchase%27%20AND%20(upper(short_title)%20like%20%27%25TOWING%25%27%20OR%20upper(short_title)%20like%20%27%25RESTAURANT%25%27)&$order=start_date,request_id",
+    "sha256": "a2c712197905812e5bb32abdb87a0716fece5c8721b9c222697e97d8f23982e8",
+    "fetchReceiptId": "7f41dedf8624499e750539fa89c0dbfb0d03d00d4215ead62dc014111225ee56"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=date_trunc_ym(start_date)%20as%20month,max(contract_amount)%20as%20max_amount,count(*)%20as%20awards&$where=selection_method_description%3D%27M/WBE%20Noncompetitive%20Small%20Purchase%27&$group=month&$order=month",
+    "sha256": "75e42ca1edb85819669af246a129fea9db899a34149a1c4f29103e11c0080929",
+    "fetchReceiptId": "72ed2b3e5d5e2741c628754cc87291b178cde0bcc1f5858c82bd459bd0ee42ab"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=request_id,start_date,agency_name,short_title,selection_method_description,pin,contract_amount,vendor_name&$where=upper(vendor_name)%20like%20%27%25BREEN%25%27%20OR%20(agency_name%3D%27Transportation%27%20AND%20upper(short_title)%20like%20%27%25TOWING%25%27)&$order=start_date,request_id",
+    "sha256": "bcace079dac4a698c78aec172f38fb93efd4a2d5fd63773ea2fce650e15655fe",
+    "fetchReceiptId": "cf1167f44300d20c78a7c3d5343021aab2ac13b55fd4f4aedd131db9a2fb8ff0"
+  }
+]

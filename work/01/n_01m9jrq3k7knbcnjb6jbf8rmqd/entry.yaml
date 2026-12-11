@@ -1,0 +1,19 @@
+{
+  "id": "n_01m9jrq3k7knbcnjb6jbf8rmqd",
+  "parent": "new-york-audit",
+  "kind": "result",
+  "title": "NYC DOT gave one towing company two same-day no-bid awards of exactly $1.5M each, $3M total",
+  "shortLabel": "DOT $3M towing no-bid split",
+  "claimedState": "supported",
+  "tags": [
+    "contracts",
+    "split-threshold",
+    "transportation"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  }
+}
