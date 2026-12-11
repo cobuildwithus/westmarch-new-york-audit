@@ -1,0 +1,19 @@
+{
+  "id": "n_01m9jtp409t9trafxm6wg2xenp",
+  "parent": "new-york-audit",
+  "kind": "result",
+  "title": "NYC Law Department gave one process-server company two same-day no-bid awards totaling $2.5M, over the $1.5M no-bid limit",
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  },
+  "shortLabel": "Law Dept $2.5M no-bid pair",
+  "claimedState": "supported",
+  "tags": [
+    "contracts",
+    "split-threshold",
+    "law-department"
+  ]
+}
