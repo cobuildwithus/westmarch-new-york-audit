@@ -1,0 +1,38 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=request_id,start_date,agency_name,short_title,selection_method_description,pin,contract_amount,vendor_name,category_description,additional_description_1&$where=request_id%20in(%2720240919124%27,%2720240919125%27)&$order=request_id",
+    "sha256": "c8a238614d7b21de7e7da45d0462a2465072fe8aea87c86e5acf45850b505de2",
+    "fetchReceiptId": "02aa09f63864bf5eab6ef131883adcaf9af8640fe50c99d4201e501940341608"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=request_id,start_date,agency_name,short_title,selection_method_description,pin,contract_amount,vendor_name&$where=agency_name%3D%27Law%20Department%27%20AND%20selection_method_description%3D%27M/WBE%20Noncompetitive%20Small%20Purchase%27&$order=start_date,request_id",
+    "sha256": "a7f2c135785acfd99f728535a6ec4b6bd49fab094d54cbb622d37078ba1311a2",
+    "fetchReceiptId": "b07be959db0d5aa0403886d4f22054c3ad141f27bbdbc5341e42d6a806fe5d45"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=request_id,start_date,agency_name,short_title,selection_method_description,pin,contract_amount,vendor_name&$where=upper(vendor_name)%20like%20%27%25IREDE%25%27&$order=start_date,request_id",
+    "sha256": "07eb60c010d07f057390835861a654f1e48629d572b5b1fa9af4e2ea2d42b73a",
+    "fetchReceiptId": "7006223de81cb98d3274687584471b4458e71d40707af52bf1312ec56661dc24"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=date_extract_y(start_date)%20as%20year,max(contract_amount)%20as%20max_amount,count(*)%20as%20awards&$where=selection_method_description%3D%27M/WBE%20Noncompetitive%20Small%20Purchase%27&$group=year&$order=year",
+    "sha256": "6078a6589e0a60d368c6a13c8b198dbb3fd61543664a4f7050cbfc28d17df66c",
+    "fetchReceiptId": "5f194d48650cb8c27cb6a486e4fa8f3d50c8026ab695937bd919010711060588"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=min(start_date)%20as%20first_award_over_1m&$where=selection_method_description%3D%27M/WBE%20Noncompetitive%20Small%20Purchase%27%20AND%20contract_amount%3E1000000",
+    "sha256": "dc6f33f3a125d08a563c284f20ea796ed34c64b8edf9bdb68d1e45979b788edd",
+    "fetchReceiptId": "373aa19f4bdeb5635b7f2ec4162afbf26896763b028f5dac854516a5f1c83ad4"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofnewyork.us/resource/qyyg-4tf5.json?$select=agency_name,vendor_name,date_trunc_ymd(start_date)%20as%20day,count(*)%20as%20n,sum(contract_amount)%20as%20total&$where=selection_method_description%3D%27M/WBE%20Noncompetitive%20Small%20Purchase%27&$group=agency_name,vendor_name,day&$having=sum(contract_amount)%3E1500000&$order=total%20DESC",
+    "sha256": "c3414cfe064acb34b4efe15287e151c02dd66ca7fcba4a5f03b61fae282030c6",
+    "fetchReceiptId": "38544f4eb75f33042a766b00dde0bda3b00807a88bebfe5a27c6ab560848d5b2"
+  }
+]
